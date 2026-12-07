@@ -22,7 +22,12 @@ A Python chatbot that remembers the conversation, replies with text-to-speech, a
 
 \- Next: cleaning emoji and markdown from replies, microphone input
 
-
+## Tech Stack
+- **Python 3**
+- **Groq API** (via the OpenAI-compatible client, model `openai/gpt-oss-20b`)
+- **openai** Python library for API calls
+- **python-dotenv** for loading the API key from `.env`
+- **pyttsx3** for offline text-to-speech
 
 \## Files
 
